@@ -1,7 +1,8 @@
 import express from 'express'
+import historicoInflacao from "./dados/dados.js"
+
 const app = express()
 
-import historicoInflacao from "./dados/dados.js"
 const data = new Date()
 
 app.get('/historicoIPCA', (req, res) => {
