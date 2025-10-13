@@ -99,7 +99,7 @@ const historicoInflacao = [
     { id: 98, ano: 2023, mes: 2, ipca: 0.84 },
     { id: 99, ano: 2023, mes: 3, ipca: 0.71 },
     { id: 100, ano: 2023, mes: 4, ipca: 0.61 },
-    { id: 101, ano: 2023, mes: 5, ipca: 0.23 },
+    { id: 101, ano: 2023, mes: 5, ipca: 0.23 }
   ];
   
   export default historicoInflacao;
