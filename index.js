@@ -1,4 +1,4 @@
-import {express} from 'express'
+import express from 'express'
 import historicoInflacao from "./dados/dados.js"
 
 const app = express()
